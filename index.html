@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Dragon Ball</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="cartao-formulario">
+
+        <h2>Consulta Dragon Ball</h2>
+
+        <p class="instrucao">
+            Digite o nome de um personagem e clique em "Buscar" para consultar suas informações.
+        </p>
+
+        <form id="formulario">
+
+            <label for="nome">Personagem</label>
+
+            <div class="linha-busca">
+                <input type="text" id="nome" placeholder="Ex: Goku, Vegeta..." required>
+
+                <button type="submit" id="botao-buscar">Buscar</button>
+            </div>
+
+            <span id="mensagem" class="mensagem"></span>
+
+            <div id="resultado" class="resultado">
+
+                <img id="imagem" src="" alt="Imagem do personagem">
+
+                <h3 id="nome-personagem"></h3>
+
+                <div class="linha-dupla">
+                    <div>
+                        <label>Gênero</label>
+                        <input type="text" id="genero" readonly>
+                    </div>
+
+                    <div>
+                        <label>Raça</label>
+                        <input type="text" id="raca" readonly>
+                    </div>
+                </div>
+
+                <div class="linha-dupla">
+                    <div>
+                        <label>KI</label>
+                        <input type="text" id="ki" readonly>
+                    </div>
+
+                    <div>
+                        <label>MAXKI</label>
+                        <input type="text" id="maxki" readonly>
+                    </div>
+                </div>
+
+                <label>Afiliação</label>
+                <input type="text" id="afiliacao" readonly>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
